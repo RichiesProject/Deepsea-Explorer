@@ -15,7 +15,7 @@ export function Operations() {
             transition={{ duration: 0.8 }}
             className="order-2 lg:order-1 relative"
           >
-            <div className="absolute inset-0 bg-secondary translate-x--4 translate-y-4 -z-10"></div>
+            <div className="absolute inset-0 bg-secondary -translate-x-4 translate-y-4 -z-10"></div>
             <img 
               src="/images/team-operations.png" 
               alt="Active Drill Floor Operations" 
