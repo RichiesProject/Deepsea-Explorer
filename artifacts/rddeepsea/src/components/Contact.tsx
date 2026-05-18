@@ -64,7 +64,7 @@ export function Contact() {
               <div>
                 <h4 className="font-mono text-xs text-primary mb-1 uppercase tracking-widest">Operations Desk (24/7)</h4>
                 <a href="tel:+12544102490" className="text-white font-bold text-lg hover:text-primary transition-colors">
-                  +1 254 410 2490
+                  +12544102490
                 </a>
                 <p className="text-muted-foreground text-sm mt-1">Always available — no hold times.</p>
               </div>
