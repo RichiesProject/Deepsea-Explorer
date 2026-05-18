@@ -6,6 +6,7 @@ import { Operations } from "@/components/Operations";
 import { Safety } from "@/components/Safety";
 import { Training } from "@/components/Training";
 import { Fleet } from "@/components/Fleet";
+import { Gallery } from "@/components/Gallery";
 import { Team } from "@/components/Team";
 import { Careers } from "@/components/Careers";
 import { Contact } from "@/components/Contact";
@@ -22,6 +23,7 @@ export default function Home() {
       <Safety />
       <Training />
       <Fleet />
+      <Gallery />
       <Team />
       <Careers />
       <Contact />
