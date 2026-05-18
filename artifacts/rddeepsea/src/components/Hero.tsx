@@ -266,10 +266,10 @@ export function Hero() {
               <div className="h-[2px] flex-1 max-w-[80px] bg-amber-400/30" />
             </div>
 
-            <h1 className="font-extrabold tracking-tight text-white mb-6 leading-[1.05]">
-              <span className="block text-[clamp(2rem,6vw,5rem)]">Pioneering the Deep —</span>
+            <h1 className="font-extrabold tracking-tight text-white mb-6 leading-[1.12]">
+              <span className="block text-[clamp(1.5rem,3.8vw,3.2rem)]">Pioneering the Deep —</span>
               <span
-                className="block text-[clamp(2.2rem,6.5vw,5.5rem)]"
+                className="block text-[clamp(1.6rem,4.2vw,3.6rem)]"
                 style={{
                   background: 'linear-gradient(90deg, #f59e0b 0%, #fcd34d 50%, #38bdf8 100%)',
                   WebkitBackgroundClip: 'text',
@@ -279,9 +279,9 @@ export function Hero() {
               >
                 Where Precision Engineering
               </span>
-              <span className="block text-[clamp(2.2rem,6.5vw,5.5rem)]">Meets the World's Most</span>
+              <span className="block text-[clamp(1.6rem,4.2vw,3.6rem)]">Meets the World's Most</span>
               <span
-                className="block text-[clamp(2rem,6vw,5rem)]"
+                className="block text-[clamp(1.5rem,3.8vw,3.2rem)]"
                 style={{
                   background: 'linear-gradient(90deg, #38bdf8 0%, #f59e0b 100%)',
                   WebkitBackgroundClip: 'text',
