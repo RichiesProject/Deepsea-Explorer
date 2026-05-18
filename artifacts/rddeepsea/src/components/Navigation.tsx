@@ -13,44 +13,94 @@ const links = [
   { name: "Careers", href: "#careers" },
 ];
 
+function RDLogo({ size = 36 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 40 40"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-label="RDdeepseaoffshore Engineering logo"
+    >
+      <rect width="40" height="40" rx="4" fill="#f59e0b" />
+      <path
+        d="M7 10 L7 30 M7 10 L16 10 C20 10 23 13 23 17 C23 21 20 24 16 24 L7 24 M16 24 L23 30"
+        stroke="#030d1a"
+        strokeWidth="3"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        fill="none"
+      />
+      <path
+        d="M27 10 L27 30 M27 10 C34 10 37 14 37 20 C37 26 34 30 27 30"
+        stroke="#030d1a"
+        strokeWidth="3"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        fill="none"
+      />
+      <circle cx="20" cy="35" r="1.5" fill="#030d1a" opacity="0.6" />
+      <circle cx="20" cy="5" r="1.5" fill="#030d1a" opacity="0.6" />
+    </svg>
+  );
+}
+
+function handleNavClick(e: React.MouseEvent<HTMLAnchorElement>, href: string) {
+  if (href.startsWith("#")) {
+    e.preventDefault();
+    const id = href.slice(1);
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (href === "#") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }
+}
+
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
+    const handleScroll = () => setIsScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  const closeMobileMenu = () => setMobileMenuOpen(false);
+
   return (
-    <header 
+    <header
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        isScrolled ? "bg-background/90 backdrop-blur-md border-b border-border py-4" : "bg-transparent py-6"
+        isScrolled
+          ? "bg-background/95 backdrop-blur-md border-b border-border py-3"
+          : "bg-transparent py-5"
       }`}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
-        <a href="#" className="flex items-center gap-2 z-50">
-          <div className="w-8 h-8 bg-primary flex items-center justify-center">
-            <span className="text-background font-black text-xl">R</span>
-          </div>
-          <span className="font-bold text-lg md:text-xl tracking-wide hidden sm:block">
+        <a
+          href="#"
+          onClick={(e) => handleNavClick(e, "#")}
+          className="flex items-center gap-3 z-50"
+        >
+          <RDLogo size={38} />
+          <span className="font-bold text-base md:text-lg tracking-wide hidden sm:block">
             RDdeepseaoffshore Engineering<span className="text-primary">.</span>
           </span>
-          <span className="font-bold text-lg md:text-xl tracking-wide sm:hidden">
+          <span className="font-bold text-base tracking-wide sm:hidden">
             RDdeepsea<span className="text-primary">.</span>
           </span>
         </a>
 
-        {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-8">
-          <ul className="flex items-center gap-6">
+        <nav className="hidden lg:flex items-center gap-6">
+          <ul className="flex items-center gap-5">
             {links.map((link) => (
               <li key={link.name}>
-                <a 
-                  href={link.href} 
+                <a
+                  href={link.href}
+                  onClick={(e) => handleNavClick(e, link.href)}
                   className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors tracking-wide"
                 >
                   {link.name}
@@ -58,26 +108,26 @@ export function Navigation() {
               </li>
             ))}
           </ul>
-          <a 
-            href="#contact" 
+          <a
+            href="#contact"
+            onClick={(e) => handleNavClick(e, "#contact")}
             className="text-sm font-bold text-primary-foreground bg-primary px-5 py-2.5 hover:bg-primary/90 transition-colors uppercase tracking-wider"
           >
             Get in Touch
           </a>
         </nav>
 
-        {/* Mobile Nav Toggle */}
-        <button 
+        <button
           className="lg:hidden text-white z-50 p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          aria-label="Toggle menu"
         >
           {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
 
-        {/* Mobile Menu */}
         <AnimatePresence>
           {mobileMenuOpen && (
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -20 }}
@@ -86,20 +136,26 @@ export function Navigation() {
               <ul className="flex flex-col items-center gap-6 text-center">
                 {links.map((link) => (
                   <li key={link.name}>
-                    <a 
-                      href={link.href} 
+                    <a
+                      href={link.href}
+                      onClick={(e) => {
+                        handleNavClick(e, link.href);
+                        closeMobileMenu();
+                      }}
                       className="text-2xl font-bold text-white hover:text-primary transition-colors"
-                      onClick={() => setMobileMenuOpen(false)}
                     >
                       {link.name}
                     </a>
                   </li>
                 ))}
               </ul>
-              <a 
-                href="#contact" 
+              <a
+                href="#contact"
+                onClick={(e) => {
+                  handleNavClick(e, "#contact");
+                  closeMobileMenu();
+                }}
                 className="mt-4 text-lg font-bold text-primary-foreground bg-primary px-8 py-4 hover:bg-primary/90 transition-colors uppercase tracking-wider"
-                onClick={() => setMobileMenuOpen(false)}
               >
                 Get in Touch
               </a>

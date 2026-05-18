@@ -2,10 +2,10 @@ import { motion } from "framer-motion";
 
 const team = [
   {
-    name: "Capt. Robert Dunbar",
+    name: "Roberts Barry Barnes",
     title: "CEO & Founder",
-    bio: "25+ years commanding deepwater drilling campaigns across the North Sea, Gulf of Mexico, and West Africa. Robert founded RDdeepseaoffshore Engineering with a single mandate: operational excellence with zero compromise.",
-    initials: "RD",
+    bio: "25+ years commanding deepwater drilling campaigns across the North Sea, Gulf of Mexico, and West Africa. Roberts founded RDdeepseaoffshore Engineering with a single mandate: operational excellence with zero compromise.",
+    initials: "RB",
   },
   {
     name: "Dr. Siobhan Maguire",
@@ -20,10 +20,10 @@ const team = [
     initials: "AV",
   },
   {
-    name: "Priya Nair",
+    name: "Michelle Tianna",
     title: "Head of HSE",
-    bio: "NEBOSH Chartered Safety Practitioner with a decade of experience implementing global HSE management systems. Under Priya's leadership, RDdeepseaoffshore has maintained a perfect LTI record since 2021.",
-    initials: "PN",
+    bio: "NEBOSH Chartered Safety Practitioner with a decade of experience implementing global HSE management systems. Under Michelle's leadership, RDdeepseaoffshore has maintained a perfect LTI record since 2021.",
+    initials: "MT",
   },
   {
     name: "Tom Acheampong",

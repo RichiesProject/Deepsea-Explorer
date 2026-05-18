@@ -266,24 +266,37 @@ export function Hero() {
               <div className="h-[2px] flex-1 max-w-[80px] bg-amber-400/30" />
             </div>
 
-            <h1 className="text-[clamp(3rem,10vw,7rem)] font-extrabold tracking-tight text-white mb-6 leading-[1.02]">
-              Frontier<br />
+            <h1 className="font-extrabold tracking-tight text-white mb-6 leading-[1.05]">
+              <span className="block text-[clamp(2rem,6vw,5rem)]">Pioneering the Deep —</span>
               <span
+                className="block text-[clamp(2.2rem,6.5vw,5.5rem)]"
                 style={{
-                  background: 'linear-gradient(90deg, #f59e0b 0%, #fcd34d 40%, #38bdf8 100%)',
+                  background: 'linear-gradient(90deg, #f59e0b 0%, #fcd34d 50%, #38bdf8 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   backgroundClip: 'text',
                 }}
               >
-                Operations.
+                Where Precision Engineering
+              </span>
+              <span className="block text-[clamp(2.2rem,6.5vw,5.5rem)]">Meets the World's Most</span>
+              <span
+                className="block text-[clamp(2rem,6vw,5rem)]"
+                style={{
+                  background: 'linear-gradient(90deg, #38bdf8 0%, #f59e0b 100%)',
+                  WebkitBackgroundClip: 'text',
+                  WebkitTextFillColor: 'transparent',
+                  backgroundClip: 'text',
+                }}
+              >
+                Demanding Offshore Projects.
               </span>
             </h1>
 
             <p className="text-lg md:text-xl text-slate-300/90 mb-10 max-w-2xl font-light leading-relaxed">
-              Precision, technology, and teamwork at thousands of metres below the surface.
-              We are{' '}
-              <span className="text-white font-semibold">RDdeepseaoffshore Engineering</span>.
+              From ultra-deepwater drilling campaigns to complex subsea infrastructure, <strong className="text-white font-semibold">RDdeepseaoffshore Engineering</strong> delivers
+              full-lifecycle offshore solutions at depths and environments where only the best survive.
+              Zero compromise. Every deployment.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">

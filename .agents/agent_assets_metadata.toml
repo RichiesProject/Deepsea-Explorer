@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "affAVdeG0YC0wwA2CdY_4"
+uri = "file://artifacts/rddeepsea/public/images/fleet-drillship.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "MY70u8ens4_14pq5Q8FiQ"
+uri = "file://artifacts/rddeepsea/public/images/fleet-semi-sub.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "cIRihHh0PlrQLpCi-ynjz"
+uri = "file://artifacts/rddeepsea/public/images/fleet-heavy-lift.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "GjtekP8iybzGUcmQ-Kg3X"
+uri = "file://artifacts/rddeepsea/public/images/fleet-rov.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "7SN6OQTaueazq9OwAdCAq"
+uri = "file://artifacts/rddeepsea/public/images/fleet-psv.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "tGYgHW8aV7I00YELnuOWt"
+uri = "file://artifacts/rddeepsea/public/images/fleet-dsv.png"
+type = "image"
+title = "generated_image"
