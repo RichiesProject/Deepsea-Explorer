@@ -1,7 +1,7 @@
 import { useRef, useMemo, useEffect, useState, Component, ReactNode } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 
 class WebGLErrorBoundary extends Component<
   { fallback: ReactNode; children: ReactNode },
@@ -208,6 +208,7 @@ function FallbackCanvas() {
 
 export function Hero() {
   const [webglOk, setWebglOk] = useState<boolean | null>(null);
+  const prefersReducedMotion = useReducedMotion();
 
   useEffect(() => {
     try {
@@ -233,6 +234,16 @@ export function Hero() {
     <FallbackCanvas />
   );
 
+  const slideY = prefersReducedMotion ? 0 : 28;
+  const duration = prefersReducedMotion ? 0.01 : 0.75;
+  const ease = [0.22, 1, 0.36, 1] as const;
+
+  const itemVariants = (delay: number) => ({
+    initial: { opacity: 0, y: slideY },
+    animate: { opacity: 1, y: 0 },
+    transition: { duration, delay: prefersReducedMotion ? 0 : delay, ease },
+  });
+
   return (
     <section
       id="hero"
@@ -253,10 +264,11 @@ export function Hero() {
 
       <div className="relative z-10 container mx-auto px-6 pt-24 pb-20">
         <div className="max-w-5xl">
+
           <motion.div
-            initial={{ opacity: 0, y: 50 }}
+            initial={{ opacity: 0, y: slideY }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.1, ease: [0.25, 0.1, 0.25, 1] }}
+            transition={{ duration, delay: prefersReducedMotion ? 0 : 0.1, ease }}
           >
             <div className="flex items-center gap-4 mb-8">
               <div className="h-[2px] w-14 bg-amber-400" />
@@ -265,58 +277,68 @@ export function Hero() {
               </span>
               <div className="h-[2px] flex-1 max-w-[80px] bg-amber-400/30" />
             </div>
-
-            <h1 className="font-extrabold tracking-tight text-white mb-6 leading-[1.12]">
-              <span className="block text-[clamp(1.5rem,3.8vw,3.2rem)]">Pioneering the Deep —</span>
-              <span
-                className="block text-[clamp(1.6rem,4.2vw,3.6rem)]"
-                style={{
-                  background: 'linear-gradient(90deg, #f59e0b 0%, #fcd34d 50%, #38bdf8 100%)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text',
-                }}
-              >
-                Where Precision Engineering
-              </span>
-              <span className="block text-[clamp(1.6rem,4.2vw,3.6rem)]">Meets the World's Most</span>
-              <span
-                className="block text-[clamp(1.5rem,3.8vw,3.2rem)]"
-                style={{
-                  background: 'linear-gradient(90deg, #38bdf8 0%, #f59e0b 100%)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text',
-                }}
-              >
-                Demanding Offshore Projects.
-              </span>
-            </h1>
-
-            <p className="text-lg md:text-xl text-slate-300/90 mb-10 max-w-2xl font-light leading-relaxed">
-              From ultra-deepwater drilling campaigns to complex subsea infrastructure, <strong className="text-white font-semibold">RDdeepseaoffshore Engineering</strong> delivers
-              full-lifecycle offshore solutions at depths and environments where only the best survive.
-              Zero compromise. Every deployment.
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-4">
-              <a
-                href="#services"
-                data-testid="link-hero-services"
-                style={{ background: '#f59e0b', color: '#040d1a' }}
-                className="inline-flex h-14 items-center justify-center px-10 text-sm font-bold hover:opacity-90 transition-opacity uppercase tracking-widest"
-              >
-                Our Services
-              </a>
-              <a
-                href="#contact"
-                data-testid="link-hero-contact"
-                className="inline-flex h-14 items-center justify-center px-10 text-sm font-semibold border border-white/25 bg-white/5 backdrop-blur-sm hover:bg-white/10 transition-all uppercase tracking-widest text-white"
-              >
-                Contact Us
-              </a>
-            </div>
           </motion.div>
+
+          <motion.h1
+            className="font-extrabold tracking-tight text-white mb-6 leading-[1.12]"
+            {...itemVariants(0.18)}
+          >
+            <span className="block text-[clamp(1.5rem,3.8vw,3.2rem)]">Pioneering the Deep —</span>
+            <span
+              className="block text-[clamp(1.6rem,4.2vw,3.6rem)]"
+              style={{
+                background: 'linear-gradient(90deg, #f59e0b 0%, #fcd34d 50%, #38bdf8 100%)',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text',
+              }}
+            >
+              Where Precision Engineering
+            </span>
+            <span className="block text-[clamp(1.6rem,4.2vw,3.6rem)]">Meets the World's Most</span>
+            <span
+              className="block text-[clamp(1.5rem,3.8vw,3.2rem)]"
+              style={{
+                background: 'linear-gradient(90deg, #38bdf8 0%, #f59e0b 100%)',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text',
+              }}
+            >
+              Demanding Offshore Projects.
+            </span>
+          </motion.h1>
+
+          <motion.p
+            className="text-lg md:text-xl text-slate-300/90 mb-10 max-w-2xl font-light leading-relaxed"
+            {...itemVariants(0.26)}
+          >
+            From ultra-deepwater drilling campaigns to complex subsea infrastructure, <strong className="text-white font-semibold">RDdeepseaoffshore Engineering</strong> delivers
+            full-lifecycle offshore solutions at depths and environments where only the best survive.
+            Zero compromise. Every deployment.
+          </motion.p>
+
+          <motion.div
+            className="flex flex-col sm:flex-row gap-4"
+            {...itemVariants(0.34)}
+          >
+            <a
+              href="#services"
+              data-testid="link-hero-services"
+              style={{ background: '#f59e0b', color: '#040d1a' }}
+              className="inline-flex h-14 items-center justify-center px-10 text-sm font-bold hover:opacity-90 transition-opacity uppercase tracking-widest"
+            >
+              Our Services
+            </a>
+            <a
+              href="#contact"
+              data-testid="link-hero-contact"
+              className="inline-flex h-14 items-center justify-center px-10 text-sm font-semibold border border-white/25 bg-white/5 backdrop-blur-sm hover:bg-white/10 transition-all uppercase tracking-widest text-white"
+            >
+              Contact Us
+            </a>
+          </motion.div>
+
         </div>
       </div>
 
@@ -324,7 +346,7 @@ export function Hero() {
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 1.8, duration: 0.8 }}
+        transition={{ delay: prefersReducedMotion ? 0 : 1.4, duration: prefersReducedMotion ? 0.01 : 0.8 }}
       >
         <span className="text-white/35 text-[10px] tracking-[0.3em] uppercase font-mono">Scroll</span>
         <motion.div

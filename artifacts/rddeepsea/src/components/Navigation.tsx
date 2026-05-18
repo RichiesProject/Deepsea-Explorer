@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 
 const links = [
   { name: "About", href: "#about" },
@@ -57,6 +57,7 @@ function handleNavClick(e: React.MouseEvent<HTMLAnchorElement>, href: string) {
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const prefersReducedMotion = useReducedMotion();
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 50);
@@ -67,7 +68,14 @@ export function Navigation() {
   const closeMobileMenu = () => setMobileMenuOpen(false);
 
   return (
-    <header
+    <motion.header
+      initial={{ opacity: 0, y: prefersReducedMotion ? 0 : -18 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{
+        duration: prefersReducedMotion ? 0.01 : 0.6,
+        delay: prefersReducedMotion ? 0 : 0.4,
+        ease: [0.22, 1, 0.36, 1],
+      }}
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         isScrolled
           ? "bg-background/95 backdrop-blur-md border-b border-border py-3"
@@ -158,6 +166,6 @@ export function Navigation() {
           )}
         </AnimatePresence>
       </div>
-    </header>
+    </motion.header>
   );
 }
