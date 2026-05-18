@@ -56,16 +56,25 @@ export function Contact() {
               </div>
             </div>
 
-            <div className="bg-background border border-border p-6 flex items-start gap-4 hover:border-primary/40 transition-colors group">
-              <div className="w-12 h-12 bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+            <div className="bg-background border border-amber-500/30 p-6 flex items-start gap-4 hover:border-amber-400/60 hover:shadow-[0_0_24px_rgba(245,158,11,0.18)] transition-all duration-300 group">
+              <div className="w-12 h-12 bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform duration-300">
                 <Phone className="text-primary w-5 h-5" />
               </div>
               <div>
-                <h4 className="font-mono text-xs text-primary mb-1 uppercase tracking-widest">Operations Desk (24/7)</h4>
-                <a href="tel:+12544102490" className="text-white font-bold text-lg hover:text-primary transition-colors">
-                  +12544102490
+                <h4 className="font-mono text-xs text-primary mb-1 uppercase tracking-widest inline-flex items-center gap-1">
+                  Operations Desk (24/7)
+                  <span className="relative inline-flex ml-1 align-middle">
+                    <span className="animate-ping absolute inline-flex h-2 w-2 rounded-full bg-amber-400 opacity-75" />
+                    <span className="relative inline-flex h-2 w-2 rounded-full bg-amber-500" />
+                  </span>
+                </h4>
+                <a href="tel:+12544102490" className="text-white font-bold text-xl hover:text-primary transition-colors block">
+                  +1 (254) 410-2490
                 </a>
-                <p className="text-muted-foreground text-sm mt-1">Always available — no hold times.</p>
+                <span className="text-amber-400/70 font-mono text-xs uppercase tracking-widest mt-0.5 block group-hover:text-amber-400 transition-colors">
+                  Call now →
+                </span>
+                <p className="text-slate-400 text-sm mt-1">Always available — no hold times.</p>
               </div>
             </div>
 
