@@ -9,6 +9,7 @@ const links = [
   { name: "Safety", href: "#safety" },
   { name: "Training", href: "#training" },
   { name: "Fleet", href: "#fleet" },
+  { name: "Team", href: "#team" },
   { name: "Careers", href: "#careers" },
 ];
 
@@ -36,10 +37,10 @@ export function Navigation() {
             <span className="text-background font-black text-xl">R</span>
           </div>
           <span className="font-bold text-lg md:text-xl tracking-wide hidden sm:block">
-            RDdeepseaoffshore<span className="text-primary">.</span>
+            RDdeepseaoffshore Engineering<span className="text-primary">.</span>
           </span>
           <span className="font-bold text-lg md:text-xl tracking-wide sm:hidden">
-            RD Offshore<span className="text-primary">.</span>
+            RDdeepsea<span className="text-primary">.</span>
           </span>
         </a>
 
