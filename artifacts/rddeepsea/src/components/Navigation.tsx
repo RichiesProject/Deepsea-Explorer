@@ -77,7 +77,7 @@ export function Navigation() {
         <a
           href="#"
           onClick={(e) => handleNavClick(e, "#")}
-          className="flex items-center gap-3 z-50"
+          className="flex items-center gap-4 z-50"
         >
           <RDLogo size={38} />
           <span className="font-bold text-base md:text-lg tracking-wide hidden sm:block">
