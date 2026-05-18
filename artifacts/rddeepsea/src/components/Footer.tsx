@@ -12,28 +12,22 @@ function RDLogoFooter() {
       width="36"
       height="36"
       viewBox="0 0 40 40"
-      fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
-      <rect width="40" height="40" rx="4" fill="#f59e0b" />
-      <path
-        d="M7 10 L7 30 M7 10 L16 10 C20 10 23 13 23 17 C23 21 20 24 16 24 L7 24 M16 24 L23 30"
-        stroke="#030d1a"
-        strokeWidth="3"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        fill="none"
-      />
-      <path
-        d="M27 10 L27 30 M27 10 C34 10 37 14 37 20 C37 26 34 30 27 30"
-        stroke="#030d1a"
-        strokeWidth="3"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        fill="none"
-      />
-      <circle cx="20" cy="35" r="1.5" fill="#030d1a" opacity="0.6" />
-      <circle cx="20" cy="5" r="1.5" fill="#030d1a" opacity="0.6" />
+      <rect width="40" height="40" rx="5" fill="#f59e0b" />
+      <text
+        x="20"
+        y="20"
+        textAnchor="middle"
+        dominantBaseline="central"
+        fontFamily="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+        fontWeight="900"
+        fontSize="17"
+        letterSpacing="1"
+        fill="#0a1628"
+      >
+        RD
+      </text>
     </svg>
   );
 }
@@ -94,7 +88,7 @@ export function Footer() {
               </li>
               <li>
                 <span className="text-white font-semibold block">HQ</span>
-                Aberdeen, Scotland
+                Belton, TX 76513
               </li>
             </ul>
           </div>

@@ -52,8 +52,7 @@ export function Contact() {
               </div>
               <div>
                 <h4 className="font-mono text-xs text-primary mb-1 uppercase tracking-widest">Global HQ</h4>
-                <p className="text-white font-bold text-lg leading-tight">Aberdeen, Scotland</p>
-                <p className="text-muted-foreground text-sm mt-1">100 Offshore Way, AB10 1XX</p>
+                <p className="text-white font-bold text-lg leading-tight">Belton, TX 76513</p>
               </div>
             </div>
 
