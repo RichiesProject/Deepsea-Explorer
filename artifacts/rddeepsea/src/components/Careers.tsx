@@ -22,7 +22,7 @@ export function Careers() {
               </div>
               <h2 className="text-4xl md:text-5xl font-bold mb-6">Forge Your Career in the Deep.</h2>
               <p className="text-muted-foreground text-lg mb-8 leading-relaxed max-w-lg">
-                We are always looking for driven, highly-skilled professionals who thrive in challenging environments. Whether offshore or onshore, your expertise powers our operations.
+                We are always looking for driven, highly skilled professionals who thrive in challenging environments. Whether offshore or onshore, your expertise powers our operations.
               </p>
               <a href="#contact" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider hover:opacity-80 transition-opacity">
                 View Open Positions <ArrowRight size={18} />

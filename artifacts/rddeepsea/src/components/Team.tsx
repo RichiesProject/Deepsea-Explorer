@@ -34,7 +34,7 @@ const team = [
   {
     name: "Ingrid Halvorsen",
     title: "Director of Training",
-    bio: "A certified well-control instructor and Human Factors specialist. Ingrid designs and delivers our world-class competency programs, partnering with top simulation training centres globally.",
+    bio: "A certified well control instructor and Human Factors specialist. Ingrid designs and delivers our world class competency programs, partnering with top simulation training centres globally.",
     initials: "IH",
   },
 ];

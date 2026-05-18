@@ -74,7 +74,7 @@ export function Contact() {
                 <span className="text-amber-400/70 font-mono text-xs uppercase tracking-widest mt-0.5 block group-hover:text-amber-400 transition-colors">
                   Call now →
                 </span>
-                <p className="text-slate-400 text-sm mt-1">Always available — no hold times.</p>
+                <p className="text-slate-400 text-sm mt-1">Always available, no hold times.</p>
               </div>
             </div>
 

@@ -283,7 +283,7 @@ export function Hero() {
             className="font-extrabold tracking-tight text-white mb-6 leading-[1.12]"
             {...itemVariants(0.18)}
           >
-            <span className="block text-[clamp(1.5rem,3.8vw,3.2rem)]">Pioneering the Deep —</span>
+            <span className="block text-[clamp(1.5rem,3.8vw,3.2rem)]">Pioneering the Deep</span>
             <span
               className="block text-[clamp(1.6rem,4.2vw,3.6rem)]"
               style={{

@@ -40,7 +40,7 @@ export function Training() {
                 To achieve our goals, we attract and retain the very best people, with a commitment to investing in your development.
               </p>
               <p>
-                Our modern technical training includes live simulation training on bespoke rig simulators, world-leading well-control training including Human Factors, theoretical and technical training, leadership development, decision making, and communication.
+                Our modern technical training includes live simulation training on bespoke rig simulators, world leading well control training including Human Factors, theoretical and technical training, leadership development, decision making, and communication.
               </p>
             </div>
             

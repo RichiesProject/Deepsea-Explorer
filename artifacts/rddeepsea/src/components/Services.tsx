@@ -41,7 +41,7 @@ export function Services() {
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">Engineering the Impossible.</h2>
           <p className="text-muted-foreground text-lg">
-            We provide full-lifecycle offshore engineering solutions, executing with precision in the harshest marine environments on the planet.
+            We provide full lifecycle offshore engineering solutions, executing with precision in the harshest marine environments on the planet.
           </p>
         </div>
 

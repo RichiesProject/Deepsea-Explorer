@@ -5,38 +5,38 @@ import { X, ChevronLeft, ChevronRight, ZoomIn } from "lucide-react";
 const photos = [
   {
     src: "/images/fleet-drillship.png",
-    alt: "7th Gen Drillship – Deep Explorer I",
-    caption: "Deep Explorer I — 7th Generation Drillship, 12,000ft Water Depth",
+    alt: "7th Gen Drillship Deep Explorer I",
+    caption: "Deep Explorer I, 7th Generation Drillship, 12,000ft Water Depth",
     category: "Fleet",
   },
   {
     src: "/images/fleet-semi-sub.png",
-    alt: "Semi-Submersible Platform – Ocean Titan",
-    caption: "Ocean Titan — Column-Stabilised Semi-Submersible",
+    alt: "Semi Submersible Platform Ocean Titan",
+    caption: "Ocean Titan, Column Stabilised Semi Submersible",
     category: "Fleet",
   },
   {
     src: "/images/fleet-heavy-lift.png",
-    alt: "Heavy Lift & Pipelay Vessel – Subsea Vanguard",
-    caption: "Subsea Vanguard — 4,000t Heavy Lift & Pipelay Vessel",
+    alt: "Heavy Lift and Pipelay Vessel Subsea Vanguard",
+    caption: "Subsea Vanguard, 4,000t Heavy Lift and Pipelay Vessel",
     category: "Operations",
   },
   {
     src: "/images/fleet-rov.png",
-    alt: "Work-Class ROV – ROV Centurion",
-    caption: "ROV Centurion — 150HP Work-Class ROV at 4,000m",
+    alt: "Work Class ROV Centurion",
+    caption: "ROV Centurion, 150HP Work Class ROV at 4,000m",
     category: "Subsea",
   },
   {
     src: "/images/fleet-psv.png",
-    alt: "Platform Supply Vessel – Marine Supporter",
-    caption: "Marine Supporter — DP2 Platform Supply Vessel",
+    alt: "Platform Supply Vessel Marine Supporter",
+    caption: "Marine Supporter, DP2 Platform Supply Vessel",
     category: "Fleet",
   },
   {
     src: "/images/fleet-dsv.png",
-    alt: "Diving Support Vessel – Atlas Diver",
-    caption: "Atlas Diver — Saturation Diving Support Vessel",
+    alt: "Diving Support Vessel Atlas Diver",
+    caption: "Atlas Diver, Saturation Diving Support Vessel",
     category: "Fleet",
   },
   {
@@ -48,19 +48,19 @@ const photos = [
   {
     src: "/images/team-crew.png",
     alt: "Offshore crew briefing",
-    caption: "Pre-operation safety briefing — zero tolerance for ambiguity",
+    caption: "Pre operation safety briefing, zero tolerance for ambiguity",
     category: "Crew",
   },
   {
     src: "/images/training-development.png",
-    alt: "Well-control simulation training",
-    caption: "Well-control simulation training at our competency centre",
+    alt: "Well control simulation training",
+    caption: "Well control simulation training at our competency centre",
     category: "Training",
   },
   {
     src: "/images/safety-gloves.png",
     alt: "HSE personal protective equipment inspection",
-    caption: "Rigorous PPE inspection — safety is non-negotiable offshore",
+    caption: "Rigorous PPE inspection, safety is non negotiable offshore",
     category: "Safety",
   },
 ];
@@ -121,7 +121,7 @@ export function Gallery() {
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">In the Field.</h2>
           <p className="text-muted-foreground text-lg">
-            A window into our operations — from iron on deck to robotics in the deep. Every image a testament to precision, scale, and capability.
+            A window into our operations. From iron on deck to robotics in the deep. Every image a testament to precision, scale, and capability.
           </p>
         </div>
 

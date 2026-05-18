@@ -62,7 +62,7 @@ export function Operations() {
               <p className="italic text-muted-foreground">
                 "In deepwater operations, you don't rise to the occasion. You sink to the level of your training and procedural discipline."
               </p>
-              <p className="mt-4 font-bold text-white">— VP of Offshore Operations</p>
+              <p className="mt-4 font-bold text-white">VP of Offshore Operations</p>
             </div>
           </motion.div>
         </div>
