@@ -6,31 +6,6 @@ function handleFooterNav(e: React.MouseEvent<HTMLAnchorElement>, href: string) {
   }
 }
 
-function RDLogoFooter() {
-  return (
-    <svg
-      width="36"
-      height="36"
-      viewBox="0 0 40 40"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <rect width="40" height="40" rx="5" fill="#f59e0b" />
-      <text
-        x="20"
-        y="20"
-        textAnchor="middle"
-        dominantBaseline="central"
-        fontFamily="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
-        fontWeight="900"
-        fontSize="17"
-        letterSpacing="1"
-        fill="#0a1628"
-      >
-        RD
-      </text>
-    </svg>
-  );
-}
 
 export function Footer() {
   return (
@@ -38,11 +13,13 @@ export function Footer() {
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
           <div>
-            <div className="flex items-center gap-3 mb-4">
-              <RDLogoFooter />
-              <span className="font-bold tracking-wide text-white text-lg">
-                RDdeepseaoffshore<span className="text-primary">.</span>
-              </span>
+            <div className="mb-4">
+              <img
+                src="/images/rddeepsea-logo.png"
+                alt="RDdeepseaoffshore Engineering"
+                className="h-10 w-auto object-contain"
+                style={{ filter: 'brightness(0.88) saturate(1.1)' }}
+              />
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
               Premier deep-sea and offshore engineering firm. Precision. Technology. Zero compromise.
@@ -77,8 +54,8 @@ export function Footer() {
             <h4 className="text-xs font-mono text-primary uppercase tracking-widest mb-4">Contact</h4>
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li>
-                <span className="text-white font-semibold block">Phone</span>
-                <a href="tel:+12544102490" className="hover:text-primary transition-colors">+12544102490</a>
+                <span className="font-mono text-xs text-primary uppercase tracking-widest block mb-0.5">Phone</span>
+                <a href="tel:+12544102490" className="text-white font-semibold hover:text-primary transition-colors">+1 (254) 410-2490</a>
               </li>
               <li>
                 <span className="text-white font-semibold block">Email</span>

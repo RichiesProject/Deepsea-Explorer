@@ -14,32 +14,6 @@ const links = [
   { name: "Careers", href: "#careers" },
 ];
 
-function RDLogo({ size = 36 }: { size?: number }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 40 40"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-label="RDdeepseaoffshore Engineering logo"
-    >
-      <rect width="40" height="40" rx="5" fill="#f59e0b" />
-      <text
-        x="20"
-        y="20"
-        textAnchor="middle"
-        dominantBaseline="central"
-        fontFamily="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
-        fontWeight="900"
-        fontSize="17"
-        letterSpacing="1"
-        fill="#0a1628"
-      >
-        RD
-      </text>
-    </svg>
-  );
-}
 
 function handleNavClick(e: React.MouseEvent<HTMLAnchorElement>, href: string) {
   if (href.startsWith("#")) {
@@ -88,13 +62,12 @@ export function Navigation() {
           onClick={(e) => handleNavClick(e, "#")}
           className="flex items-center gap-4 z-50"
         >
-          <RDLogo size={38} />
-          <span className="font-bold text-base md:text-lg tracking-wide hidden sm:block">
-            RDdeepseaoffshore Engineering<span className="text-primary">.</span>
-          </span>
-          <span className="font-bold text-base tracking-wide sm:hidden">
-            RDdeepsea<span className="text-primary">.</span>
-          </span>
+          <img
+            src="/images/rddeepsea-logo.png"
+            alt="RDdeepseaoffshore Engineering"
+            className="h-10 w-auto object-contain"
+            style={{ filter: 'brightness(0.88) saturate(1.1)' }}
+          />
         </a>
 
         <nav className="hidden lg:flex items-center gap-6">
