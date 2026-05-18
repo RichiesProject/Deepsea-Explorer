@@ -17,7 +17,7 @@ export function Footer() {
               <img
                 src="/images/rddeepsea-logo.png"
                 alt="RDdeepseaoffshore Engineering"
-                className="h-10 w-auto object-contain"
+                className="h-16 w-auto object-contain"
                 style={{ filter: 'brightness(0.88) saturate(1.1)' }}
               />
             </div>
