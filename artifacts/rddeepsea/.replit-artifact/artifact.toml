@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "RDdeepseaoffshore Engineering"
+version = "1.0.0"
+id = "artifacts/rddeepsea"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24895
+
+[services.development]
+run = "pnpm --filter @workspace/rddeepsea run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/rddeepsea", "run", "build" ]
+publicDir = "artifacts/rddeepsea/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24895"
+BASE_PATH = "/"
